@@ -1,0 +1,12 @@
+project: savantenvs/AI-on-the-edge-device
+target: fuzz_unzip
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_unzip/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_unzip
+    libfuzzer: true
+    dictionary: /mayhem/mayhem/fuzz_unzip/fuzz_unzip.dict
+    timeout: 5

@@ -1,0 +1,4 @@
+# Build outputs from a local mayhem/build.sh run; never part of the source tree.
+mayhem/out
+fuzz_*
+ctrf-report.json
