@@ -1,0 +1,11 @@
+project: savantenvs/AI-on-the-edge-device
+target: fuzz_wlanini
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_wlanini/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_wlanini
+    libfuzzer: true
+    timeout: 5

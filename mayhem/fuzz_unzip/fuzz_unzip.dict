@@ -1,0 +1,14 @@
+# Tokens for zip entry names in the OTA / upload archive layout (unzip_file, unzip_firmware).
+dotdot="../"
+dotdot_bs="..\\"
+dotdot_up="../../"
+html="html/"
+config="config/"
+config_initial="config-initial/"
+firmware="firmware.bin"
+config_ini="config.ini"
+slash="/"
+# Local file header, central directory header and end-of-central-directory signatures.
+lfh="PK\x03\x04"
+cdh="PK\x01\x02"
+eocd="PK\x05\x06"
